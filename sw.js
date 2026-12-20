@@ -1,4 +1,4 @@
-const CACHE_NAME = 'portada-digital-v5';
+const CACHE_NAME = 'portada-digital-v6';
 const SHELL_FILES = [
   './',
   './index.html',
