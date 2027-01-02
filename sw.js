@@ -1,4 +1,4 @@
-const CACHE_NAME = 'portada-digital-v9';
+const CACHE_NAME = 'portada-digital-v10';
 const SHELL_FILES = [
   './',
   './index.html',
@@ -9,7 +9,7 @@ const SHELL_FILES = [
 
 self.addEventListener('install', event => {
   event.waitUntil(
-    caches.open(CACHE_NAME).then(cache => cache.addAll(SHELL_FILES))
+    caches.open(CACHE_NAME).then(cache => cache.addAll(SHELL_FILES.map(url => new Request(url, { cache: 'reload' }))))
   );
   self.skipWaiting();
 });
